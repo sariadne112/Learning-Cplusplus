@@ -1,0 +1,120 @@
+14:07:54 **** Build of configuration Debug for project Syntax_Correction_2 ****
+mingw32-make all 
+'Building file: ../CSC450_CT1_mod1-2.cpp'
+'Invoking: Cross G++ Compiler'
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"CSC450_CT1_mod1-2.d" -MT"CSC450_CT1_mod1-2.o" -o "CSC450_CT1_mod1-2.o" "../CSC450_CT1_mod1-2.cpp"
+'Finished building: ../CSC450_CT1_mod1-2.cpp'
+' '
+'Building target: Syntax_Correction_2'
+'Invoking: Cross G++ Linker'
+g++  -o "Syntax_Correction_2" ./CSC450_CT1_mod1-2.o   
+'Finished building target: Syntax_Correction_2'
+' '
+14:08:19 **** Incremental Build of configuration Debug for project Syntax_Correction_1 ****
+mingw32-make all 
+'Building file: ../CSC450_CT1_mod1-1.cpp'
+'Invoking: Cross G++ Compiler'
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"CSC450_CT1_mod1-1.d" -MT"CSC450_CT1_mod1-1.o" -o "CSC450_CT1_mod1-1.o" "../CSC450_CT1_mod1-1.cpp"
+'Finished building: ../CSC450_CT1_mod1-1.cpp'
+' '
+'Building target: Syntax_Correction_1'
+'Invoking: Cross G++ Linker'
+g++  -o "Syntax_Correction_1" ./CSC450_CT1_mod1-1.o   
+'Finished building target: Syntax_Correction_1'
+' '
+14:08:49 **** Incremental Build of configuration Debug for project Syntax_Correction_2 ****
+mingw32-make all 
+'Building file: ../CSC450_CT1_mod1-2.cpp'
+'Invoking: Cross G++ Compiler'
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"CSC450_CT1_mod1-2.d" -MT"CSC450_CT1_mod1-2.o" -o "CSC450_CT1_mod1-2.o" "../CSC450_CT1_mod1-2.cpp"
+'Finished building: ../CSC450_CT1_mod1-2.cpp'
+' '
+'Building target: Syntax_Correction_2'
+'Invoking: Cross G++ Linker'
+g++  -o "Syntax_Correction_2" ./CSC450_CT1_mod1-2.o   
+'Finished building target: Syntax_Correction_2'
+' '
+14:09:15 **** Incremental Build of configuration Debug for project Syntax_Correction_2 ****
+mingw32-make all 
+'Building file: ../CSC450_CT1_mod1-2.cpp'
+'Invoking: Cross G++ Compiler'
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"CSC450_CT1_mod1-2.d" -MT"CSC450_CT1_mod1-2.o" -o "CSC450_CT1_mod1-2.o" "../CSC450_CT1_mod1-2.cpp"
+'Finished building: ../CSC450_CT1_mod1-2.cpp'
+' '
+'Building target: Syntax_Correction_2'
+'Invoking: Cross G++ Linker'
+g++  -o "Syntax_Correction_2" ./CSC450_CT1_mod1-2.o   
+'Finished building target: Syntax_Correction_2'
+' '
+14:12:20 **** Clean-only build of configuration Debug for project Basic_Programming ****
+mingw32-make clean 
+rm -rf ./BasiFile.d ./BasiFile.o
+process_begin: CreateProcess(NULL, rm -rf ./BasiFile.d ./BasiFile.o, ...) failed.
+make (e=2): The system cannot find the file specified.
+mingw32-make: [subdir.mk:28: clean--2e-] Error 2 (ignored)
+rm -rf Basic_Programming
+process_begin: CreateProcess(NULL, rm -rf Basic_Programming, ...) failed.
+make (e=2): The system cannot find the file specified.
+mingw32-make: [makefile:73: clean] Error 2 (ignored)
+' '
+14:12:20 **** Clean-only build of configuration Debug for project Syntax_Correction_1 ****
+mingw32-make clean 
+rm -rf ./CSC450_CT1_mod1-1.d ./CSC450_CT1_mod1-1.o
+process_begin: CreateProcess(NULL, rm -rf ./CSC450_CT1_mod1-1.d ./CSC450_CT1_mod1-1.o, ...) failed.
+make (e=2): The system cannot find the file specified.
+mingw32-make: [subdir.mk:28: clean--2e-] Error 2 (ignored)
+rm -rf Syntax_Correction_1
+process_begin: CreateProcess(NULL, rm -rf Syntax_Correction_1, ...) failed.
+make (e=2): The system cannot find the file specified.
+mingw32-make: [makefile:73: clean] Error 2 (ignored)
+' '
+14:12:21 **** Clean-only build of configuration Debug for project Syntax_Correction_2 ****
+mingw32-make clean 
+rm -rf ./CSC450_CT1_mod1-2.d ./CSC450_CT1_mod1-2.o
+process_begin: CreateProcess(NULL, rm -rf ./CSC450_CT1_mod1-2.d ./CSC450_CT1_mod1-2.o, ...) failed.
+make (e=2): The system cannot find the file specified.
+rm -rf Syntax_Correction_2
+mingw32-make: [subdir.mk:28: clean--2e-] Error 2 (ignored)
+process_begin: CreateProcess(NULL, rm -rf Syntax_Correction_2, ...) failed.
+make (e=2): The system cannot find the file specified.
+mingw32-make: [makefile:73: clean] Error 2 (ignored)
+' '
+14:12:21 **** Build of configuration Debug for project Basic_Programming ****
+mingw32-make all 
+'Building target: Basic_Programming'
+'Invoking: Cross G++ Linker'
+g++  -o "Basic_Programming" ./BasiFile.o   
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file Basic_Programming.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+mingw32-make: *** [makefile:67: Basic_Programming] Error 1
+"mingw32-make all" terminated with exit code 2. Build might be incomplete.
+14:12:21 **** Build of configuration Debug for project Syntax_Correction_1 ****
+mingw32-make all 
+'Building target: Syntax_Correction_1'
+'Invoking: Cross G++ Linker'
+g++  -o "Syntax_Correction_1" ./CSC450_CT1_mod1-1.o   
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file Syntax_Correction_1.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+mingw32-make: *** [makefile:67: Syntax_Correction_1] Error 1
+"mingw32-make all" terminated with exit code 2. Build might be incomplete.
+14:12:21 **** Build of configuration Debug for project Syntax_Correction_2 ****
+mingw32-make all 
+'Building file: ../CSC450_CT1_mod1-2.cpp'
+'Invoking: Cross G++ Compiler'
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"CSC450_CT1_mod1-2.d" -MT"CSC450_CT1_mod1-2.o" -o "CSC450_CT1_mod1-2.o" "../CSC450_CT1_mod1-2.cpp"
+'Finished building: ../CSC450_CT1_mod1-2.cpp'
+' '
+'Building target: Syntax_Correction_2'
+'Invoking: Cross G++ Linker'
+g++  -o "Syntax_Correction_2" ./CSC450_CT1_mod1-2.o   
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file Syntax_Correction_2.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+mingw32-make: *** [makefile:67: Syntax_Correction_2] Error 1
+"mingw32-make all" terminated with exit code 2. Build might be incomplete.
+14:14:12 **** Incremental Build of configuration Debug for project Syntax_Correction_2 ****
+mingw32-make all 
+'Building target: Syntax_Correction_2'
+'Invoking: Cross G++ Linker'
+g++  -o "Syntax_Correction_2" ./CSC450_CT1_mod1-2.o   
+'Finished building target: Syntax_Correction_2'
+' '

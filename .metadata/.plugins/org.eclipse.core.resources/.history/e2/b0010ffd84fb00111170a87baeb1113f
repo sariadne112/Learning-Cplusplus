@@ -1,0 +1,40 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+ {
+	// Store first name
+	    string name;
+	    cout << "Enter your name: ";
+	    getline(cin, name);
+
+	    // Store last name
+	    string lastName;
+	    cout << "Enter your last name: ";
+	    getline(cin, lastName);
+
+	    // Store address
+	    string address;
+	    cout << "Enter your address: ";
+	    getline(cin, address);
+
+	    // Store city
+	    string city;
+	    cout << name << ", enter your city: ";
+	    getline(cin, city);
+
+	    // Store ZIP code
+	    string zipCode;
+	    cout << name << ", enter your ZIP code: ";
+	    getline(cin, zipCode);
+
+	    // Display information
+	    cout << endl;
+	    cout << "Name: " << name << " " << lastName << endl;
+	    cout << "Address: " << address << ", "
+	         << city << ", " << zipCode << endl;
+
+	    return 0;
+
+ }

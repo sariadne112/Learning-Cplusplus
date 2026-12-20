@@ -1,0 +1,12 @@
+14:12:21 **** Build of configuration Debug for project Syntax_Correction_1 ****
+mingw32-make all 
+'Building target: Syntax_Correction_1'
+'Invoking: Cross G++ Linker'
+g++  -o "Syntax_Correction_1" ./CSC450_CT1_mod1-1.o   
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file Syntax_Correction_1.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+mingw32-make: *** [makefile:67: Syntax_Correction_1] Error 1
+"mingw32-make all" terminated with exit code 2. Build might be incomplete.
+
+14:12:21 Build Failed. 3 errors, 0 warnings. (took 250ms)
+

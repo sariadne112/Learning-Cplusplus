@@ -1,0 +1,31 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+ {
+	//Store Name
+	string name;
+	cout << "Enter your name: ";
+	cin >> name;
+
+	string lastName;
+	cout << "Enter your last name: ";
+	cin >> lastName;
+
+	string address;
+	cout << "Enter your address: ";
+	cin >> address;
+
+	string city;
+	cout << name << " Enter your City: " << endl;
+	cin >> city;
+
+	int zipCode;
+	cout << name << " Enter you Zip code: " << endl;
+	cin >> zipCode;
+	cout << name << " " << lastName << endl;
+	cout << "Address: " << address << ", " << city << ", " << zipCode << endl;
+	return 0;
+
+ }

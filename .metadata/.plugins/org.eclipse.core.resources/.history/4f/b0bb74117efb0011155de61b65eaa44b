@@ -1,0 +1,16 @@
+#include<iostream>
+#include <bits/stdc++.h>
+using namespace std;
+
+int main()
+ {
+	//Store Name
+	string name;
+
+	cin >> name;
+
+	//print name string using cout
+	cout << name;
+	return 0;
+
+ }

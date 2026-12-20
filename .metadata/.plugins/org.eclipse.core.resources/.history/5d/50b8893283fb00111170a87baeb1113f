@@ -1,0 +1,19 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+ {
+	//Store Name
+	string name;
+	cout << "Enter your name: ";
+	cin >> name;
+
+	string lastName;
+	cout << "Enter your last name: ";
+	cin >> lastName;
+
+	cout << name << " " << lastName << endl;
+	return 0;
+
+ }

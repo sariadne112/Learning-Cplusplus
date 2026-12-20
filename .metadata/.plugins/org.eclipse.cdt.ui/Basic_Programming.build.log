@@ -1,0 +1,12 @@
+14:12:21 **** Build of configuration Debug for project Basic_Programming ****
+mingw32-make all 
+'Building target: Basic_Programming'
+'Invoking: Cross G++ Linker'
+g++  -o "Basic_Programming" ./BasiFile.o   
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file Basic_Programming.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+mingw32-make: *** [makefile:67: Basic_Programming] Error 1
+"mingw32-make all" terminated with exit code 2. Build might be incomplete.
+
+14:12:21 Build Failed. 3 errors, 0 warnings. (took 307ms)
+
