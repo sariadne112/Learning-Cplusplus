@@ -1,0 +1,1 @@
+BasiFile.o: ../BasiFile.cpp
